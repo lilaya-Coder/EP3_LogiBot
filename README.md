@@ -41,6 +41,5 @@ GOOGLE_API_KEY=tu_api_key_aqui
 GOOGLE_API_KEY=tu_api_key_aqui
 
 6. **Ejecutar batería de pruebas y levantar Dashboard:**
-**Ejecutar batería de pruebas y levantar Dashboard:**
 python test_runner.py
 streamlit run dashboard.py
